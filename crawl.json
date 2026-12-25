@@ -6721,7 +6721,10 @@
   "elmo|grandmagotrunoverbyareindeer":[1,20812,20812,0,2048],
   "johnlegend|whatchristmasmeanstome":[1,20812,20812,0,2048],
   "franksinatra|wewishyouthemerriest":[1,20812,20812,0,2048],
-  "brucespringsteen|merrychristmasbaby":[1,20812,20812,0,2048]
+  "brucespringsteen|merrychristmasbaby":[1,20812,20812,0,2048],
+  "ellafitzgerald|medleywethreekingsoforientareolittletownofbethlehem":[1,20812,20812,0,2048],
+  "johnwilliams|carolofthebells":[1,20812,20812,0,2048],
+  "mariahcarey|christmas":[1,20812,20812,0,2048]
  },
  "tg":{
   "ellalangley|choosintexas":20766,
@@ -23904,7 +23907,7 @@
   "skillet":{"a":"Skillet","s":{"lb":5,"sim":1},"d":20806},
   "alanismorissette":{"a":"Alanis Morissette","s":{"lb":5,"ye:1996":4,"sim":1,"ye:2002":4},"d":20806},
   "jonhopkins":{"a":"Jon Hopkins","s":{"lb":5},"d":20806},
-  "johnwilliams":{"a":"John Williams","s":{"lb":5,"cc:ie":2,"cc:gb":2},"d":20806},
+  "johnwilliams":{"a":"John Williams","s":{"lb":5,"cc:ie":2,"cc:gb":2,"hot":6},"d":20812,"g":"pop"},
   "ramindjawadi":{"a":"Ramin Djawadi","s":{"lb":5},"d":20806},
   "explosionsinthesky":{"a":"Explosions in the Sky","s":{"lb":5},"d":20806},
   "thieverycorporation":{"a":"Thievery Corporation","s":{"lb":5},"d":20806},
@@ -50417,6 +50420,7 @@
   "1766395821":20804,
   "1766454853":20805,
   "1766575426":20805,
+  "1766595286":20812,
   "1766601266":20804,
   "1766601277":20804,
   "1766620528":20804,
